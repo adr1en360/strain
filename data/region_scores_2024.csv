@@ -1,0 +1,213 @@
+system_id,system_name,country_name,area_type,waits_19,waits_24,ed_19,ed_24,los_24,readm_24,spend_24,recovery_score,efficiency_score,outcome_score,strain_type,action
+197,Ethiopia Region 01,Ethiopia,Metropolitan,11.675,15.675,65.6,54.125,5.0249999999999995,12.375,28.75,21.1,100.0,41.9,Strained and starved,Fund basic capacity first: staff and essential supplies
+199,Ethiopia Region 03,Ethiopia,Mixed,12.7,14.974999999999998,65.9,55.849999999999994,5.425,12.075000000000001,29.0,45.5,99.5,41.9,Strained and starved,Fund basic capacity first: staff and essential supplies
+200,Ethiopia Region 04,Ethiopia,Rural,9.675,13.15,72.35,62.449999999999996,5.075,13.6,31.25,35.6,99.1,42.3,Strained and starved,Fund basic capacity first: staff and essential supplies
+202,Uganda Region 02,Uganda,Urban,9.525,12.075,66.025,53.8,4.625,12.475,40.25,32.5,98.6,51.5,Strained and starved,Fund basic capacity first: staff and essential supplies
+207,Malawi Region 03,Malawi,Mixed,9.65,12.750000000000002,67.225,57.724999999999994,5.05,11.425,45.5,41.7,98.1,54.2,Strained and starved,Fund basic capacity first: staff and essential supplies
+201,Uganda Region 01,Uganda,Metropolitan,11.925,15.8,66.9,55.849999999999994,5.15,11.875,39.25,24.3,97.6,43.6,Strained and starved,Fund basic capacity first: staff and essential supplies
+209,Rwanda Region 01,Rwanda,Metropolitan,9.0,11.8,70.32499999999999,53.324999999999996,4.95,12.025,51.25,22.6,97.2,54.0,Strained and starved,Fund basic capacity first: staff and essential supplies
+208,Malawi Region 04,Malawi,Rural,9.875,13.374999999999998,58.225,51.675,4.949999999999999,12.049999999999999,48.25,59.4,96.7,49.7,Strained and starved,Fund basic capacity first: staff and essential supplies
+205,Malawi Region 01,Malawi,Metropolitan,10.125,14.25,61.8,52.5,5.725,11.899999999999999,45.5,35.0,96.2,40.4,Strained and starved,Fund basic capacity first: staff and essential supplies
+204,Uganda Region 04,Uganda,Rural,10.100000000000001,13.2,69.925,56.025,5.125,15.2,38.0,23.2,95.8,33.3,Strained and starved,Fund basic capacity first: staff and essential supplies
+212,Rwanda Region 04,Rwanda,Rural,8.475,10.025,66.4,47.25,5.075,13.8,54.5,34.0,95.3,45.0,Strained and starved,Fund basic capacity first: staff and essential supplies
+203,Uganda Region 03,Uganda,Mixed,13.125,18.5,65.95,49.525,5.375,12.7,40.75,6.1,94.8,33.4,Strained and starved,Fund basic capacity first: staff and essential supplies
+210,Rwanda Region 02,Rwanda,Urban,9.575,12.05,66.57499999999999,48.60000000000001,5.6,13.075,55.0,25.2,94.3,40.0,Strained and starved,Fund basic capacity first: staff and essential supplies
+211,Rwanda Region 03,Rwanda,Mixed,6.325,8.950000000000001,67.15,53.375,5.5,15.100000000000001,54.75,28.8,93.9,39.5,Strained and starved,Fund basic capacity first: staff and essential supplies
+198,Ethiopia Region 02,Ethiopia,Urban,11.450000000000001,16.425,76.05,66.55,5.975,18.075,29.75,29.6,93.4,21.5,Strained and starved,Fund basic capacity first: staff and essential supplies
+181,India Region 01,India,Metropolitan,9.125,13.35,76.47500000000001,64.75,5.325,12.275,69.25,18.5,92.9,48.0,Strained and starved,Fund basic capacity first: staff and essential supplies
+182,India Region 02,India,Urban,10.85,13.549999999999999,73.60000000000001,60.7,5.6,11.175,73.5,29.2,92.5,47.9,Strained and starved,Fund basic capacity first: staff and essential supplies
+184,India Region 04,India,Rural,9.6,13.325,71.65,61.125,5.3999999999999995,13.175,67.75,28.1,92.0,40.2,Strained and starved,Fund basic capacity first: staff and essential supplies
+185,Nigeria Region 01,Nigeria,Metropolitan,12.25,16.25,79.725,72.175,5.4,12.575,79.0,50.2,91.5,45.3,Strained and starved,Fund basic capacity first: staff and essential supplies
+186,Nigeria Region 02,Nigeria,Urban,10.8,12.525,79.85,69.14999999999999,4.975,14.825,81.75,46.0,91.0,43.8,Strained and starved,Fund basic capacity first: staff and essential supplies
+187,Nigeria Region 03,Nigeria,Mixed,10.225000000000001,13.149999999999999,80.775,69.92500000000001,5.125,16.425,74.25,33.7,90.6,38.1,Strained and starved,Fund basic capacity first: staff and essential supplies
+206,Malawi Region 02,Malawi,Urban,12.774999999999999,17.4,64.5,50.6,5.2,15.225000000000001,47.0,11.2,90.1,23.8,Strained and starved,Fund basic capacity first: staff and essential supplies
+191,Kenya Region 03,Kenya,Mixed,10.425,14.1,70.675,66.675,5.6000000000000005,12.175,91.25,63.2,89.6,44.8,Strained and starved,Fund basic capacity first: staff and essential supplies
+183,India Region 03,India,Mixed,11.95,16.125,72.075,61.25,5.425000000000001,13.65,68.75,22.6,89.2,31.7,Strained and starved,Fund basic capacity first: staff and essential supplies
+192,Kenya Region 04,Kenya,Rural,10.0,13.3,75.45,68.375,6.700000000000001,12.774999999999999,91.5,59.0,88.7,40.9,Strained and starved,Fund basic capacity first: staff and essential supplies
+193,Egypt Region 01,Egypt,Metropolitan,6.95,8.825,71.2,58.875,3.9750000000000005,13.15,135.5,38.8,88.2,58.1,Strained and starved,Fund basic capacity first: staff and essential supplies
+195,Egypt Region 03,Egypt,Mixed,7.574999999999999,9.625,73.95,60.10000000000001,3.875,12.500000000000002,145.5,33.5,87.7,59.1,Strained and starved,Fund basic capacity first: staff and essential supplies
+188,Nigeria Region 04,Nigeria,Rural,11.575,14.350000000000001,72.3,61.14999999999999,5.199999999999999,14.55,85.75,34.9,87.3,33.3,Strained and starved,Fund basic capacity first: staff and essential supplies
+190,Kenya Region 02,Kenya,Urban,10.875000000000002,14.85,77.4,71.425,6.475,14.875,95.0,58.5,86.8,31.5,Strained and starved,Fund basic capacity first: staff and essential supplies
+194,Egypt Region 02,Egypt,Urban,6.8,9.100000000000001,71.35,59.225,4.125,15.775,141.25,34.9,86.3,46.2,Strained and starved,Fund basic capacity first: staff and essential supplies
+189,Kenya Region 01,Kenya,Metropolitan,11.049999999999999,13.95,66.82499999999999,61.225,6.949999999999999,13.45,97.5,69.6,85.8,30.8,Strained and starved,Fund basic capacity first: staff and essential supplies
+196,Egypt Region 04,Egypt,Rural,8.049999999999999,10.025,69.575,56.525,3.7249999999999996,15.875,141.0,35.4,85.4,43.3,Strained and starved,Fund basic capacity first: staff and essential supplies
+169,Türkiye Region 01,Türkiye,Metropolitan,8.875,11.375,84.175,75.125,3.85,11.125,464.75,52.8,84.9,75.5,Strained and starved,Fund basic capacity first: staff and essential supplies
+170,Türkiye Region 02,Türkiye,Urban,11.725000000000001,14.975000000000001,87.575,82.6,4.15,13.2,456.5,66.3,84.4,63.9,Strained and starved,Fund basic capacity first: staff and essential supplies
+172,Türkiye Region 04,Türkiye,Rural,10.5,14.100000000000001,85.775,75.55,4.175,12.225,487.0,32.0,84.0,62.9,Strained and starved,Fund basic capacity first: staff and essential supplies
+171,Türkiye Region 03,Türkiye,Mixed,11.775,15.725,83.1,73.775,4.1,12.2,514.75,36.3,83.5,58.7,Strained and starved,Fund basic capacity first: staff and essential supplies
+166,Mexico Region 02,Mexico,Urban,9.025,12.45,72.625,63.375,4.550000000000001,10.925,648.75,42.0,83.0,60.9,Strained and starved,Fund basic capacity first: staff and essential supplies
+177,South Africa Region 01,South Africa,Metropolitan,14.725,17.025,85.675,76.525,4.9,12.325,659.75,53.3,82.5,58.2,Strained and starved,Fund basic capacity first: staff and essential supplies
+179,South Africa Region 03,South Africa,Mixed,17.1,22.525,85.225,77.25,5.475,10.375,684.5,41.6,82.1,59.8,Strained and starved,Fund basic capacity first: staff and essential supplies
+165,Mexico Region 01,Mexico,Metropolitan,9.85,13.85,76.075,68.85,4.675000000000001,12.175,686.0,52.1,81.6,55.4,Strained and starved,Fund basic capacity first: staff and essential supplies
+167,Mexico Region 03,Mexico,Mixed,12.124999999999998,14.05,74.45,64.125,4.825,11.5,692.75,47.1,81.1,54.8,Strained and starved,Fund basic capacity first: staff and essential supplies
+180,South Africa Region 04,South Africa,Rural,12.400000000000002,16.275,81.275,69.675,5.175,11.825,673.5,21.9,80.7,50.1,Strained and starved,Fund basic capacity first: staff and essential supplies
+168,Mexico Region 04,Mexico,Rural,9.375,12.35,80.075,70.22500000000001,4.125,14.775,663.0,40.4,80.2,48.6,Strained and starved,Fund basic capacity first: staff and essential supplies
+178,South Africa Region 02,South Africa,Urban,14.175,18.825,84.475,72.85,5.15,12.425,707.75,16.3,79.7,48.3,Strained and starved,Fund basic capacity first: staff and essential supplies
+175,China Region 03,China,Mixed,11.25,13.325,82.19999999999999,70.025,9.375,14.35,640.5,36.8,79.2,25.5,Strained and starved,Fund basic capacity first: staff and essential supplies
+176,China Region 04,China,Rural,10.3,12.375,80.35,66.2,9.15,14.625,617.5,31.6,78.8,24.4,Strained and starved,Fund basic capacity first: staff and essential supplies
+174,China Region 02,China,Urban,9.375,10.0,78.625,63.900000000000006,10.225,16.65,603.75,41.3,78.3,22.4,Strained and starved,Fund basic capacity first: staff and essential supplies
+161,Brazil Region 01,Brazil,Metropolitan,11.575,15.275,79.025,68.45,5.4,13.6,1049.25,28.1,77.8,37.8,Strained and starved,Fund an elective backlog programme
+162,Brazil Region 02,Brazil,Urban,14.850000000000001,19.45,79.45,69.725,5.375,13.274999999999999,1082.75,28.9,77.4,37.6,Strained and starved,Fund an elective backlog programme
+164,Brazil Region 04,Brazil,Rural,12.85,15.774999999999999,71.75,64.225,5.55,13.1,1033.25,60.3,76.9,35.6,Strained and starved,Fund an elective backlog programme
+173,China Region 01,China,Metropolitan,9.45,10.55,76.175,59.825,9.850000000000001,15.450000000000001,649.5,37.3,76.4,20.9,Strained and starved,Fund basic capacity first: staff and essential supplies
+163,Brazil Region 03,Brazil,Mixed,12.3,16.65,72.69999999999999,61.349999999999994,5.325,14.875,1059.5,19.6,75.9,27.3,Strained and starved,Fund an elective backlog programme
+94,Spain Region 02,Spain,Urban,9.8,12.049999999999999,88.24999999999999,78.075,8.075,10.924999999999999,3503.25,45.3,75.5,62.6,Spending without recovery,Fund an elective backlog programme
+99,Spain Region 07,Spain,Mixed,8.3,11.524999999999999,86.625,79.7,8.4,13.125,3201.5,61.1,75.0,53.5,Spending without recovery,Run a discharge and length-of-stay programme
+141,New Zealand Region 05,New Zealand,Metropolitan,5.95,6.475,86.17500000000001,79.57499999999999,6.6000000000000005,12.475,4598.5,84.0,74.5,75.1,Recovered,Fund an elective backlog programme
+139,New Zealand Region 03,New Zealand,Mixed,6.8500000000000005,7.975,83.6,78.22500000000001,7.0249999999999995,9.850000000000001,4823.5,84.4,74.1,77.4,Recovered,Fund an elective backlog programme
+142,New Zealand Region 06,New Zealand,Urban,5.25,5.95,84.925,76.8,6.4750000000000005,12.55,4506.5,74.3,73.6,70.6,Recovered,Fund an elective backlog programme
+137,New Zealand Region 01,New Zealand,Metropolitan,7.1499999999999995,7.425000000000001,81.67500000000001,72.975,6.575,11.85,4332.75,75.2,73.1,67.8,Recovered,Fix ED patient flow before adding capacity
+106,Italy Region 06,Italy,Urban,9.25,12.850000000000001,87.22500000000001,81.175,7.5,11.95,4093.75,61.0,72.6,62.0,Spending without recovery,Fund an elective backlog programme
+143,New Zealand Region 07,New Zealand,Mixed,6.4,6.825,80.925,72.30000000000001,6.7749999999999995,11.725,4742.5,73.1,72.2,67.5,Recovered,Fix ED patient flow before adding capacity
+98,Spain Region 06,Spain,Urban,8.125,11.274999999999999,87.625,79.875,8.075,14.024999999999999,3645.75,56.4,71.7,51.1,Spending without recovery,Fund an elective backlog programme
+103,Italy Region 03,Italy,Mixed,9.375,13.950000000000001,84.6,77.6,8.025,12.55,3566.5,50.2,71.2,49.0,Spending without recovery,Fund an elective backlog programme
+87,Finland Region 03,Finland,Mixed,7.5,7.824999999999999,90.10000000000001,83.675,8.125,11.3,5623.75,88.8,70.8,76.5,Recovered,Fix ED patient flow before adding capacity
+144,New Zealand Region 08,New Zealand,Rural,6.475,6.300000000000001,85.1,79.025,7.55,14.075000000000001,4755.5,92.8,70.3,62.7,Recovered,Fix ED patient flow before adding capacity
+85,Finland Region 01,Finland,Metropolitan,9.4,9.2,89.04999999999998,85.15,8.450000000000001,10.05,5657.5,95.5,69.8,73.4,Recovered,Run a discharge and length-of-stay programme
+93,Spain Region 01,Spain,Metropolitan,9.375,13.6,88.1,79.175,9.075,13.1,3578.75,38.7,69.3,45.6,Spending without recovery,Run a discharge and length-of-stay programme
+138,New Zealand Region 02,New Zealand,Urban,5.975,6.35,81.025,74.625,8.274999999999999,13.2,4464.75,87.7,68.9,56.8,Recovered,Fix ED patient flow before adding capacity
+155,South Korea Region 03,South Korea,Mixed,13.425,14.475,84.825,75.075,19.225,12.125,3043.5,57.8,68.4,38.5,Bed-blocked,Run a discharge and length-of-stay programme
+97,Spain Region 05,Spain,Metropolitan,8.925,11.8,84.5,74.0,8.225,13.524999999999999,3365.0,37.0,67.9,42.4,Spending without recovery,Fund an elective backlog programme
+96,Spain Region 04,Spain,Rural,10.525,13.5,86.35,78.30000000000001,7.4,14.049999999999999,3576.75,55.8,67.5,45.0,Spending without recovery,Fund an elective backlog programme
+126,Canada Region 06,Canada,Urban,5.7749999999999995,8.5,88.64999999999999,81.525,6.800000000000001,11.5,6549.5,64.6,67.0,77.1,Recovered,Fund an elective backlog programme
+140,New Zealand Region 04,New Zealand,Rural,6.0,6.8,83.80000000000001,76.4,7.4,15.675,4570.5,78.5,66.5,52.4,Recovered,Fund an elective backlog programme
+101,Italy Region 01,Italy,Metropolitan,8.575,12.774999999999999,79.19999999999999,70.3,8.75,11.675,3880.5,39.4,66.0,43.7,Spending without recovery,Run a discharge and length-of-stay programme
+91,Finland Region 07,Finland,Mixed,8.725000000000001,9.075000000000001,88.39999999999999,82.725,7.95,12.875,5883.5,90.4,65.6,65.2,Recovered,Fix ED patient flow before adding capacity
+95,Spain Region 03,Spain,Mixed,9.325,12.225000000000001,82.825,74.3,9.175,13.475000000000001,3485.0,54.2,65.1,38.2,Spending without recovery,Run a discharge and length-of-stay programme
+127,Canada Region 07,Canada,Mixed,7.175000000000001,10.3,88.25,79.225,7.5,11.175,6334.25,46.7,64.6,69.0,Spending without recovery,Fund an elective backlog programme
+37,Netherlands Region 01,Netherlands,Metropolitan,9.975000000000001,14.975000000000001,85.20000000000002,75.94999999999999,4.65,11.575000000000001,6044.25,31.8,64.2,65.7,Spending without recovery,Fund an elective backlog programme
+86,Finland Region 02,Finland,Urban,8.149999999999999,7.975,88.30000000000001,80.57499999999999,8.575,13.2,5656.0,85.0,63.7,61.4,Recovered,Run a discharge and length-of-stay programme
+90,Finland Region 06,Finland,Urban,9.3,9.549999999999999,89.775,80.65,8.025,12.475000000000001,5919.0,72.6,63.2,64.0,Recovered,Fix ED patient flow before adding capacity
+66,Sweden Region 06,Sweden,Urban,8.325,7.874999999999999,76.925,69.425,4.975,10.925,7016.0,81.2,62.7,75.0,Recovered,Fix ED patient flow before adding capacity
+9,United Kingdom Region 09,United Kingdom,Metropolitan,7.025,13.875,85.55000000000001,75.575,7.699999999999999,11.524999999999999,4964.5,21.9,62.3,52.6,Spending without recovery,Fund an elective backlog programme
+39,Netherlands Region 03,Netherlands,Mixed,8.95,14.3,83.44999999999999,75.85000000000001,4.5,9.549999999999999,6679.25,44.8,61.8,70.3,Spending without recovery,Fund an elective backlog programme
+92,Finland Region 08,Finland,Rural,8.524999999999999,8.350000000000001,89.85,83.575,8.15,13.950000000000001,5734.75,92.9,61.3,60.3,Recovered,Fix ED patient flow before adding capacity
+12,United Kingdom Region 12,United Kingdom,Rural,7.4,13.899999999999999,83.325,74.875,6.9,11.45,5202.5,36.6,60.8,54.4,Spending without recovery,Fund an elective backlog programme
+17,Ireland Region 05,Ireland,Metropolitan,6.45,9.375,86.25,73.57499999999999,5.425000000000001,10.525,7029.0,26.8,60.4,71.6,Spending without recovery,Fund an elective backlog programme
+124,Canada Region 04,Canada,Rural,5.9750000000000005,8.2,87.07499999999999,79.10000000000001,7.175,13.15,6405.5,64.2,59.9,65.2,Recovered,Fund an elective backlog programme
+104,Italy Region 04,Italy,Rural,8.45,11.45,83.82499999999999,74.825,8.175,15.4,3606.5,47.9,59.4,36.5,Spending without recovery,Fund an elective backlog programme
+6,United Kingdom Region 06,United Kingdom,Urban,6.75,13.2,86.25,77.075,6.15,13.1,5300.25,29.5,59.0,53.1,Spending without recovery,Fund an elective backlog programme
+2,United Kingdom Region 02,United Kingdom,Urban,9.05,18.375,84.825,78.825,6.625,12.0,5348.75,46.9,58.5,53.6,Spending without recovery,Fund an elective backlog programme
+88,Finland Region 04,Finland,Rural,9.5,10.025,90.25,85.0,7.525,13.6,5974.75,88.4,58.0,59.4,Recovered,Fix ED patient flow before adding capacity
+89,Finland Region 05,Finland,Metropolitan,6.825,6.9,88.89999999999999,82.6,8.450000000000001,14.475000000000001,6030.5,94.7,57.5,59.7,Recovered,Run a discharge and length-of-stay programme
+128,Canada Region 08,Canada,Rural,6.9750000000000005,9.45,88.525,80.275,7.699999999999999,13.125,6427.0,60.4,57.1,61.5,Recovered,Fund an elective backlog programme
+13,Ireland Region 01,Ireland,Metropolitan,7.3999999999999995,11.175,84.85,76.45,5.275,12.225000000000001,6991.25,46.7,56.6,66.9,Spending without recovery,Fund an elective backlog programme
+16,Ireland Region 04,Ireland,Rural,8.875,12.174999999999999,85.60000000000001,75.875,6.025,11.125,6663.5,38.8,56.1,63.5,Spending without recovery,Fund an elective backlog programme
+145,Japan Region 01,Japan,Metropolitan,8.775,9.524999999999999,82.39999999999999,71.625,16.575,12.075,4965.25,51.4,55.7,47.3,Bed-blocked,Run a discharge and length-of-stay programme
+147,Japan Region 03,Japan,Mixed,8.025,9.025,78.22500000000001,67.625,15.425,10.575000000000001,5391.5,51.2,55.2,50.8,Bed-blocked,Run a discharge and length-of-stay programme
+68,Sweden Region 08,Sweden,Rural,8.425,8.475,78.35,68.95,4.9,10.775,7884.75,73.5,54.7,74.1,Recovered,Fix ED patient flow before adding capacity
+29,Germany Region 01,Germany,Metropolitan,9.2,8.950000000000001,87.32499999999999,77.625,8.975000000000001,12.075000000000001,6530.25,67.6,54.2,61.3,Recovered,Run a discharge and length-of-stay programme
+4,United Kingdom Region 04,United Kingdom,Rural,8.600000000000001,16.575,85.92500000000001,79.45,6.949999999999999,13.125,5056.5,46.5,53.8,47.1,Spending without recovery,Fund an elective backlog programme
+83,Denmark Region 07,Denmark,Mixed,7.449999999999999,8.375,83.7,75.925,5.2,12.5,7784.25,75.0,53.3,71.9,Recovered,Fund an elective backlog programme
+19,Ireland Region 07,Ireland,Mixed,8.0,12.475,83.775,75.17500000000001,5.425000000000001,11.600000000000001,6880.5,40.4,52.8,63.0,Spending without recovery,Fund an elective backlog programme
+42,Netherlands Region 06,Netherlands,Urban,10.100000000000001,15.524999999999999,84.275,77.225,4.95,12.55,6575.25,47.5,52.4,59.8,Spending without recovery,Fund an elective backlog programme
+123,Canada Region 03,Canada,Mixed,6.624999999999999,8.5,90.725,84.30000000000001,8.149999999999999,14.225000000000001,6446.5,75.9,51.9,58.5,Recovered,Fund an elective backlog programme
+78,Denmark Region 02,Denmark,Urban,8.45,9.225,87.275,78.675,5.425,12.925,7750.5,69.8,51.4,70.0,Recovered,Fix ED patient flow before adding capacity
+146,Japan Region 02,Japan,Urban,9.5,10.2,80.32499999999999,68.39999999999999,17.325000000000003,10.175,5248.5,47.6,50.9,47.0,Bed-blocked,Run a discharge and length-of-stay programme
+10,United Kingdom Region 10,United Kingdom,Urban,8.425,16.45,83.75,75.75,7.199999999999999,11.475,5536.5,37.5,50.5,49.5,Spending without recovery,Fund an elective backlog programme
+100,Spain Region 08,Spain,Rural,9.425,13.725000000000001,82.1,72.94999999999999,9.2,14.049999999999999,3288.75,35.4,50.0,29.3,Spending without recovery,Run a discharge and length-of-stay programme
+33,Germany Region 05,Germany,Metropolitan,7.8,7.950000000000001,85.475,76.6,8.65,12.125,7050.75,77.7,49.5,62.8,Recovered,Run a discharge and length-of-stay programme
+1,United Kingdom Region 01,United Kingdom,Metropolitan,8.625,15.75,86.775,80.275,6.65,13.975000000000001,5178.25,46.8,49.1,45.9,Spending without recovery,Fund an elective backlog programme
+122,Canada Region 02,Canada,Urban,7.074999999999999,9.35,86.3,76.975,6.8999999999999995,13.675,6502.0,51.2,48.6,56.4,Recovered,Fund an elective backlog programme
+121,Canada Region 01,Canada,Metropolitan,7.4750000000000005,10.4,89.025,80.57499999999999,6.925000000000001,13.975000000000001,6559.0,53.7,48.1,56.6,Recovered,Fund an elective backlog programme
+44,Netherlands Region 08,Netherlands,Rural,8.65,12.25,85.32499999999999,76.85,5.2,13.4,6792.25,47.9,47.6,58.6,Spending without recovery,Fund an elective backlog programme
+40,Netherlands Region 04,Netherlands,Rural,7.75,12.275,82.77499999999999,75.35,5.074999999999999,13.8,6474.75,48.3,47.2,55.1,Spending without recovery,Fund an elective backlog programme
+32,Germany Region 04,Germany,Rural,7.575,7.424999999999999,83.85,78.17500000000001,8.399999999999999,14.275,6620.0,95.2,46.7,56.2,Recovered,Run a discharge and length-of-stay programme
+79,Denmark Region 03,Denmark,Mixed,8.0,7.925,87.0,78.85000000000001,5.7,14.825000000000001,7433.25,84.3,46.2,62.7,Recovered,Fix ED patient flow before adding capacity
+107,Italy Region 07,Italy,Mixed,11.25,15.825,87.125,78.525,7.7250000000000005,18.325,3775.75,39.7,45.8,31.8,Spending without recovery,Fund an elective backlog programme
+28,France Region 08,France,Rural,9.225000000000001,15.125,86.64999999999999,78.875,9.7,11.774999999999999,5767.0,42.5,45.3,48.1,Spending without recovery,Run a discharge and length-of-stay programme
+77,Denmark Region 01,Denmark,Metropolitan,10.7,10.3,85.05000000000001,76.44999999999999,5.0,14.274999999999999,7223.5,73.6,44.8,59.8,Recovered,Fix ED patient flow before adding capacity
+5,United Kingdom Region 05,United Kingdom,Metropolitan,7.475,14.799999999999999,81.275,72.95,6.725,13.075,5115.75,36.3,44.3,42.0,Spending without recovery,Fund an elective backlog programme
+73,Norway Region 05,Norway,Metropolitan,7.925000000000001,8.175,89.225,81.55000000000001,5.125,12.25,10116.25,84.0,43.9,82.6,Recovered,Fix ED patient flow before adding capacity
+151,Japan Region 07,Japan,Mixed,11.45,11.5,82.67500000000001,69.55,15.275,10.8,5635.5,54.7,43.4,46.0,Bed-blocked,Run a discharge and length-of-stay programme
+11,United Kingdom Region 11,United Kingdom,Mixed,7.2749999999999995,15.3,85.35,75.875,7.75,12.575000000000001,5338.0,24.6,42.9,43.3,Spending without recovery,Fund an elective backlog programme
+18,Ireland Region 06,Ireland,Urban,7.824999999999999,11.274999999999999,84.625,75.85,5.3,13.75,7026.25,46.5,42.5,56.8,Spending without recovery,Fund an elective backlog programme
+26,France Region 06,France,Urban,8.8,15.049999999999999,87.72500000000001,78.75,9.3,12.0,5874.5,32.8,42.0,47.3,Spending without recovery,Run a discharge and length-of-stay programme
+62,Sweden Region 02,Sweden,Urban,8.15,8.425,77.425,64.875,5.9,11.825,7392.5,51.5,41.5,59.3,Recovered,Fix ED patient flow before adding capacity
+159,South Korea Region 07,South Korea,Mixed,11.575,13.4,84.775,69.44999999999999,16.875,13.575000000000001,3303.75,33.5,41.0,26.3,Bed-blocked,Run a discharge and length-of-stay programme
+41,Netherlands Region 05,Netherlands,Metropolitan,8.0,12.1,84.025,73.65,4.825,14.575,6679.75,26.4,40.6,52.8,Spending without recovery,Fund an elective backlog programme
+8,United Kingdom Region 08,United Kingdom,Rural,7.574999999999999,15.55,84.825,77.775,6.85,13.8,5511.25,44.1,40.1,43.5,Spending without recovery,Fund an elective backlog programme
+34,Germany Region 06,Germany,Urban,9.149999999999999,9.1,86.575,76.725,8.85,13.15,6703.75,69.9,39.6,52.7,Recovered,Run a discharge and length-of-stay programme
+125,Canada Region 05,Canada,Metropolitan,6.825,10.2,88.0,78.10000000000001,7.075,15.825000000000001,5970.75,36.6,39.2,46.9,Spending without recovery,Fund an elective backlog programme
+67,Sweden Region 07,Sweden,Mixed,9.775,10.1,74.275,64.625,5.6,10.95,7500.25,66.4,38.7,58.4,Recovered,Fix ED patient flow before adding capacity
+131,Australia Region 03,Australia,Mixed,7.75,9.125,72.525,66.15,5.0,13.350000000000001,7176.5,80.5,38.2,55.8,Recovered,Fund an elective backlog programme
+81,Denmark Region 05,Denmark,Metropolitan,11.25,11.350000000000001,82.97500000000001,72.775,4.949999999999999,12.149999999999999,8376.75,66.0,37.7,65.2,Recovered,Fix ED patient flow before adding capacity
+74,Norway Region 06,Norway,Urban,6.975,7.300000000000001,87.35000000000001,79.15,4.85,13.575,10097.25,78.4,37.3,78.5,Recovered,Fix ED patient flow before adding capacity
+61,Sweden Region 01,Sweden,Metropolitan,9.675,9.8,76.75,67.07499999999999,5.05,13.0,7357.75,70.0,36.8,57.0,Recovered,Fix ED patient flow before adding capacity
+102,Italy Region 02,Italy,Urban,10.899999999999999,14.675,80.8,72.25,7.95,14.45,3879.25,45.3,36.3,30.0,Spending without recovery,Fund an elective backlog programme
+84,Denmark Region 08,Denmark,Rural,6.574999999999999,7.049999999999999,82.77499999999999,72.425,4.975,15.025,7812.0,57.5,35.8,60.4,Recovered,Fix ED patient flow before adding capacity
+3,United Kingdom Region 03,United Kingdom,Mixed,8.174999999999999,16.375,84.325,75.025,7.125,12.8,5328.5,25.8,35.4,41.2,Spending without recovery,Fund an elective backlog programme
+150,Japan Region 06,Japan,Urban,8.149999999999999,9.325,82.10000000000001,70.2,14.7,13.175,5216.5,45.0,34.9,40.3,Bed-blocked,Run a discharge and length-of-stay programme
+20,Ireland Region 08,Ireland,Rural,8.375,11.950000000000001,81.075,69.82499999999999,6.3500000000000005,12.325000000000001,6488.25,26.5,34.4,49.5,Spending without recovery,Fund an elective backlog programme
+65,Sweden Region 05,Sweden,Metropolitan,7.975,7.675000000000001,72.575,64.3,5.8999999999999995,13.075,7213.5,78.8,34.0,54.5,Recovered,Fix ED patient flow before adding capacity
+82,Denmark Region 06,Denmark,Urban,8.95,8.85,84.625,75.575,5.475,13.925,7925.5,76.5,33.5,59.8,Recovered,Fix ED patient flow before adding capacity
+21,France Region 01,France,Metropolitan,11.899999999999999,21.125,85.2,74.57499999999999,8.175,10.125,6086.75,14.2,33.0,45.6,Spending without recovery,Fund an elective backlog programme
+22,France Region 02,France,Urban,8.625,13.775,83.95,72.69999999999999,8.925,11.225000000000001,5969.25,17.6,32.5,44.7,Spending without recovery,Run a discharge and length-of-stay programme
+154,South Korea Region 02,South Korea,Urban,11.900000000000002,12.8,84.4,72.15,18.174999999999997,15.575,2968.25,45.5,32.1,21.9,Bed-blocked,Run a discharge and length-of-stay programme
+69,Norway Region 01,Norway,Metropolitan,7.7250000000000005,7.85,85.025,77.225,5.325,12.475,10281.75,85.4,31.6,75.6,Recovered,Fix ED patient flow before adding capacity
+134,Australia Region 06,Australia,Urban,7.775,8.675,78.55,71.375,4.925000000000001,14.825,7803.25,78.8,31.1,57.1,Recovered,Fund an elective backlog programme
+149,Japan Region 05,Japan,Metropolitan,8.825,9.35,82.275,72.025,17.45,12.899999999999999,5875.0,57.3,30.7,42.6,Bed-blocked,Run a discharge and length-of-stay programme
+38,Netherlands Region 02,Netherlands,Urban,10.25,14.725000000000001,83.57499999999999,75.675,4.95,14.925,6444.0,45.0,30.2,46.7,Spending without recovery,Fund an elective backlog programme
+156,South Korea Region 04,South Korea,Rural,11.575,13.174999999999999,83.35,69.275,18.375,14.7,3008.75,37.4,29.7,21.6,Bed-blocked,Run a discharge and length-of-stay programme
+135,Australia Region 07,Australia,Mixed,10.25,11.649999999999999,75.725,65.275,5.6,12.25,6976.75,50.1,29.2,49.8,Spending without recovery,Fix ED patient flow before adding capacity
+14,Ireland Region 02,Ireland,Urban,6.824999999999999,10.649999999999999,83.07499999999999,71.9,5.699999999999999,13.600000000000001,6821.0,24.3,28.8,48.5,Spending without recovery,Fund an elective backlog programme
+132,Australia Region 04,Australia,Rural,7.375,9.3,74.52499999999999,65.05,6.2250000000000005,12.3,7536.5,53.9,28.3,52.7,Recovered,Fund an elective backlog programme
+129,Australia Region 01,Australia,Metropolitan,8.975000000000001,10.85,75.7,66.425,6.125,12.375,7160.5,56.8,27.8,49.4,Recovered,Fund an elective backlog programme
+80,Denmark Region 04,Denmark,Rural,8.9,9.375,81.975,71.925,5.574999999999999,13.25,7976.5,59.9,27.4,54.6,Recovered,Fix ED patient flow before adding capacity
+52,Austria Region 08,Austria,Rural,8.075,10.149999999999999,79.875,66.225,7.625,12.299999999999999,6919.5,33.5,26.9,47.2,Spending without recovery,Fund an elective backlog programme
+43,Netherlands Region 07,Netherlands,Mixed,8.899999999999999,14.450000000000001,84.15,73.525,5.5,13.149999999999999,6834.0,18.9,26.4,46.4,Spending without recovery,Fund an elective backlog programme
+31,Germany Region 03,Germany,Mixed,9.625,10.3,84.45,76.65,8.499999999999998,13.925,6839.25,76.7,25.9,46.4,Recovered,Run a discharge and length-of-stay programme
+72,Norway Region 04,Norway,Rural,9.049999999999999,8.85,85.85000000000001,75.35,5.225,12.125,10679.75,61.1,25.5,72.2,Recovered,Fix ED patient flow before adding capacity
+35,Germany Region 07,Germany,Mixed,8.875,8.45,86.825,77.475,9.575000000000001,14.025,7416.75,65.8,25.0,49.8,Recovered,Run a discharge and length-of-stay programme
+109,United States Region 01,United States,Metropolitan,5.9,7.775,87.65,80.32499999999999,4.75,13.125,12245.25,71.9,24.5,81.7,Recovered,Fund an elective backlog programme
+45,Austria Region 01,Austria,Metropolitan,10.1,12.725000000000001,79.07499999999999,64.375,7.324999999999999,11.775,6788.0,25.9,24.1,44.3,Spending without recovery,Fund an elective backlog programme
+105,Italy Region 05,Italy,Metropolitan,10.05,14.149999999999999,83.92500000000001,74.15,8.875,17.424999999999997,3782.0,31.4,23.6,24.1,Spending without recovery,Run a discharge and length-of-stay programme
+76,Norway Region 08,Norway,Rural,6.800000000000001,6.475,85.47500000000001,74.80000000000001,5.1,14.85,10166.75,57.0,23.1,63.7,Recovered,Fix ED patient flow before adding capacity
+157,South Korea Region 05,South Korea,Metropolitan,12.475,13.925,83.275,73.35,17.1,16.025,3330.75,53.8,22.6,20.9,Bed-blocked,Run a discharge and length-of-stay programme
+70,Norway Region 02,Norway,Urban,8.625,8.975000000000001,85.325,77.15,4.975,14.700000000000001,10334.25,77.8,22.2,64.4,Recovered,Fix ED patient flow before adding capacity
+133,Australia Region 05,Australia,Metropolitan,7.6,8.799999999999999,69.175,62.075,5.05,15.649999999999999,7350.5,77.6,21.7,45.6,Recovered,Fund an elective backlog programme
+148,Japan Region 04,Japan,Rural,9.05,10.425,81.225,70.775,15.500000000000002,14.0,5429.25,50.5,21.2,32.9,Bed-blocked,Run a discharge and length-of-stay programme
+49,Austria Region 05,Austria,Metropolitan,7.05,10.775,81.0,65.225,8.425,12.45,6763.25,14.6,20.8,40.8,Spending without recovery,Run a discharge and length-of-stay programme
+111,United States Region 03,United States,Mixed,4.675,6.725,81.85,73.275,5.7749999999999995,11.125,12324.75,61.6,20.3,74.2,Recovered,Fund an elective backlog programme
+7,United Kingdom Region 07,United Kingdom,Mixed,7.175000000000001,15.750000000000002,84.725,77.225,7.375,15.274999999999999,5799.25,40.4,19.8,34.9,Spending without recovery,Fund an elective backlog programme
+108,Italy Region 08,Italy,Rural,13.0,19.0,81.95,72.875,7.65,17.450000000000003,3586.5,31.7,19.3,21.5,Spending without recovery,Fund an elective backlog programme
+160,South Korea Region 08,South Korea,Rural,14.0,16.65,86.575,74.05,16.225,15.275,3272.25,30.4,18.9,19.3,Bed-blocked,Run a discharge and length-of-stay programme
+153,South Korea Region 01,South Korea,Metropolitan,13.825,13.975000000000001,82.05,69.325,16.549999999999997,15.275,3046.5,53.3,18.4,18.0,Bed-blocked,Run a discharge and length-of-stay programme
+71,Norway Region 03,Norway,Mixed,7.950000000000001,8.3,85.7,77.05,5.7749999999999995,13.875,10736.0,73.9,17.9,62.6,Recovered,Fix ED patient flow before adding capacity
+130,Australia Region 02,Australia,Urban,9.7,11.024999999999999,66.1,54.625,5.875,12.700000000000001,7441.0,45.6,17.5,43.2,Spending without recovery,Fix ED patient flow before adding capacity
+113,United States Region 05,United States,Metropolitan,5.375,7.1000000000000005,80.82499999999999,71.075,5.25,11.6,12644.25,53.8,17.0,73.2,Recovered,Fund an elective backlog programme
+36,Germany Region 08,Germany,Rural,9.3,9.85,82.725,73.19999999999999,9.025,13.95,7018.0,62.3,16.5,40.4,Recovered,Run a discharge and length-of-stay programme
+25,France Region 05,France,Metropolitan,11.950000000000001,17.725,86.69999999999999,77.75,8.725000000000001,13.55,6240.5,33.7,16.0,35.5,Spending without recovery,Run a discharge and length-of-stay programme
+114,United States Region 06,United States,Urban,5.550000000000001,7.375,82.69999999999999,73.475,5.449999999999999,10.675,13574.75,58.0,15.6,76.9,Recovered,Fund an elective backlog programme
+117,United States Region 09,United States,Metropolitan,6.45,8.350000000000001,82.94999999999999,72.6,5.45,11.6,12543.5,47.1,15.1,70.0,Recovered,Fund an elective backlog programme
+120,United States Region 12,United States,Rural,6.1,7.774999999999999,84.45,73.07499999999999,5.775,11.475,12909.5,44.1,14.6,71.2,Recovered,Fund an elective backlog programme
+46,Austria Region 02,Austria,Urban,8.425,11.024999999999999,82.75,68.65,8.075,13.399999999999999,7098.75,27.6,13.9,38.9,Spending without recovery,Fund an elective backlog programme
+50,Austria Region 06,Austria,Urban,8.275,11.075,82.44999999999999,67.825,8.899999999999999,13.099999999999998,6754.5,25.2,13.9,37.0,Spending without recovery,Run a discharge and length-of-stay programme
+54,Switzerland Region 02,Switzerland,Urban,7.324999999999999,9.525,86.4,77.325,7.949999999999999,11.675,11988.5,55.3,13.2,65.4,Recovered,Fund an elective backlog programme
+56,Switzerland Region 04,Switzerland,Rural,8.025,11.525,85.725,79.825,8.399999999999999,11.100000000000001,11881.0,62.5,12.7,64.2,Recovered,Run a discharge and length-of-stay programme
+47,Austria Region 03,Austria,Mixed,7.1,9.6,78.075,63.575,8.075,14.325,6458.5,27.7,12.3,34.3,Spending without recovery,Fund an elective backlog programme
+119,United States Region 11,United States,Mixed,5.475,7.825,82.19999999999999,70.75,5.35,12.125,12965.0,36.6,11.8,68.5,Recovered,Fund an elective backlog programme
+64,Sweden Region 04,Sweden,Rural,9.325,9.85,68.55000000000001,59.675,6.800000000000001,13.575,7578.25,70.0,11.3,39.9,Recovered,Fix ED patient flow before adding capacity
+136,Australia Region 08,Australia,Rural,8.525,10.225,68.82499999999999,58.89999999999999,5.375,14.875,7484.5,52.8,10.8,39.3,Recovered,Fund an elective backlog programme
+63,Sweden Region 03,Sweden,Mixed,9.225,9.5,75.30000000000001,67.45,5.574999999999999,15.475000000000001,8029.25,82.0,10.4,41.0,Recovered,Fix ED patient flow before adding capacity
+15,Ireland Region 03,Ireland,Mixed,7.55,10.424999999999999,79.725,65.82499999999999,6.225,15.475000000000001,6986.0,25.9,9.9,34.6,Spending without recovery,Fund an elective backlog programme
+51,Austria Region 07,Austria,Mixed,8.5,11.825,84.2,69.55000000000001,8.475,14.15,6684.0,19.1,9.4,32.2,Spending without recovery,Run a discharge and length-of-stay programme
+115,United States Region 07,United States,Mixed,6.050000000000001,8.1,82.6,71.3,5.525,12.399999999999999,13229.5,40.6,9.0,63.6,Recovered,Fund an elective backlog programme
+116,United States Region 08,United States,Rural,5.875,7.575,85.7,79.1,5.775,15.475,12764.5,76.7,8.5,61.1,Recovered,Fund an elective backlog programme
+30,Germany Region 02,Germany,Urban,9.075,9.55,83.8,70.55,8.625,15.674999999999999,6725.0,46.0,8.0,32.2,Spending without recovery,Run a discharge and length-of-stay programme
+75,Norway Region 07,Norway,Mixed,6.95,6.975,83.425,71.075,5.45,15.325,11169.75,57.1,7.5,52.7,Recovered,Fix ED patient flow before adding capacity
+152,Japan Region 08,Japan,Rural,11.0,12.6,81.375,69.05,15.925,14.525,5245.25,41.3,7.1,24.2,Bed-blocked,Run a discharge and length-of-stay programme
+59,Switzerland Region 07,Switzerland,Mixed,7.200000000000001,8.95,82.725,78.67500000000001,8.575,14.100000000000001,11352.0,81.4,6.6,52.2,Recovered,Run a discharge and length-of-stay programme
+118,United States Region 10,United States,Urban,5.95,7.9,82.725,72.575,4.9,15.025,13220.75,48.1,6.1,60.0,Recovered,Fund an elective backlog programme
+27,France Region 07,France,Mixed,9.275,15.65,84.575,76.19999999999999,9.55,15.075,5880.25,37.7,5.7,26.2,Spending without recovery,Run a discharge and length-of-stay programme
+158,South Korea Region 06,South Korea,Urban,12.700000000000001,14.05,82.5,66.2,18.1,15.55,3149.5,36.6,5.2,13.8,Bed-blocked,Run a discharge and length-of-stay programme
+24,France Region 04,France,Rural,9.174999999999999,16.45,86.575,76.525,9.175,15.45,5687.75,21.1,4.7,24.6,Spending without recovery,Run a discharge and length-of-stay programme
+58,Switzerland Region 06,Switzerland,Urban,7.8999999999999995,10.375,85.675,80.575,8.8,14.075000000000001,11821.5,74.1,4.2,49.5,Recovered,Run a discharge and length-of-stay programme
+110,United States Region 02,United States,Urban,6.0,8.100000000000001,84.375,76.9,6.375,14.95,13507.25,68.2,3.8,56.4,Recovered,Fund an elective backlog programme
+112,United States Region 04,United States,Rural,6.15,8.575,84.225,73.8,6.1,15.299999999999999,12501.5,41.7,3.3,49.6,Recovered,Fund an elective backlog programme
+60,Switzerland Region 08,Switzerland,Rural,8.95,12.05,81.325,72.2,8.325,12.175,11890.75,45.8,2.8,46.4,Spending without recovery,Fund an elective backlog programme
+53,Switzerland Region 01,Switzerland,Metropolitan,9.5,13.125,85.325,76.4,8.525,12.649999999999999,11815.25,43.5,2.4,45.9,Spending without recovery,Run a discharge and length-of-stay programme
+57,Switzerland Region 05,Switzerland,Metropolitan,8.649999999999999,11.625,82.89999999999999,76.39999999999999,8.549999999999999,12.75,12728.5,63.8,1.9,48.6,Recovered,Run a discharge and length-of-stay programme
+23,France Region 03,France,Mixed,9.674999999999999,16.1,84.35000000000001,74.025,8.9,15.8,5768.25,20.4,1.4,21.1,Spending without recovery,Run a discharge and length-of-stay programme
+48,Austria Region 04,Austria,Rural,8.925,11.85,76.625,60.324999999999996,9.175,14.375,6508.75,21.8,0.9,23.3,Spending without recovery,Run a discharge and length-of-stay programme
+55,Switzerland Region 03,Switzerland,Mixed,9.825000000000001,13.075,85.4,78.42500000000001,8.100000000000001,17.45,11367.75,60.6,0.5,37.3,Recovered,Fund an elective backlog programme
