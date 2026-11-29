@@ -30,7 +30,7 @@ Outcome Score (0 to 100) is a percentile rank of 2024 waits, ED performance, len
 
 Two models sit behind the dashboard. An ARIMA model forecasts UK elective waits to 2026 from the quarterly series. Its holdout error was 3.1%, and the forecast stays flat at about 14 to 15 weeks, which we report as no recovery in the forecast rather than a precise prediction. A K-Means clustering groups the 212 regions into four strain types: Recovered (77 regions; the group's high mean spend is pulled up by the United States), Spending without recovery (67), Strained and starved (52), and Bed-blocked (16, every region in Japan and South Korea, where stays average 16.8 days). The grouping is soft, so a type is a starting label for a conversation, not a verdict.
 
-Each red-flag region also gets a first action from fixed rules applied in a fixed order: basic capacity funding where spending is below $1,000 per person, a length-of-stay programme where stays sit in the worst quarter, ED flow work where the ED gap is the largest, a backlog programme where waits drive the gap, and retention work where vacancies and burnout are both high. The rules and their definitions are in docs/PRD.md, section 8.
+Each red-flag region also gets a first action from fixed rules applied in a fixed order: basic capacity funding where spending is below $1,000 per person, a length-of-stay programme where stays sit in the worst quarter, ED flow work where the ED gap is the largest, a backlog programme where waits drive the gap, and retention work where vacancies and burnout are both high. The rules run in the analysis notebook, in the same fixed order.
 
 ## Run it
 
