@@ -16,7 +16,8 @@ st.set_page_config(page_title="STRΔIN", layout="wide")
 st.markdown(
     """
     <style>
-    #MainMenu, header, footer {visibility: hidden;}
+    #MainMenu, footer {visibility: hidden;}
+    header[data-testid="stHeader"] {background: transparent; box-shadow: none;}
     .block-container {padding: 2.4rem 3.2rem 3rem 3.2rem; max-width: 1560px;}
     section[data-testid="stSidebar"] {background-color: #0A1E38; border-right: 1px solid #2A4A73;}
     h1 {letter-spacing: 0; margin-bottom: 0.1rem;}
