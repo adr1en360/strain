@@ -1,8 +1,8 @@
 # 10Alytics Health: EDA and Time-Series Report
 
 Team Syntax Terrors. Ran Sun 29 Nov 2026.
-Script: `~/workspace/10alytics-health/analysis/health_analysis.py` (reproducible, every number below comes from it).
-Outputs: `~/workspace/10alytics-health/analysis/outputs/` (results.json, region_scores_2024.csv, country_scores_2024.csv, global_quarterly_series.csv, uk_waits_forecast.csv).
+Script: `analysis/strain_analysis.ipynb` (reproducible, every number below comes from it).
+Outputs: `analysis/outputs/` (results.json, region_scores_2024.csv, country_scores_2024.csv, global_quarterly_series.csv, uk_waits_forecast.csv), with the score tables also copied to `data/`.
 
 **All figures are simulated data** (per DATA_DICTIONARY.md). Findings are about the dataset, which is what the brief asks for. They must not be cited as real-world evidence.
 Method: means are simple averages across regions and quarters as stored, not population-weighted.

@@ -12,7 +12,7 @@ Three measured gaps, each expressed in the dataset's own units. No patient volum
 | Action | Measured gap | Gain if 25% closes | Gain if 50% closes (planning case) | Gain if 75% closes | Unit |
 |---|---|---|---|---|---|
 | Bring UK elective waits to the 2024 EU mean | 4.0 | 1.0 | 2.0 | 3.0 | weeks saved per elective patient |
-| Bring worst-quartile regions' waits to the global median | 4.7 | 1.2 | 2.4 | 3.5 | weeks saved per elective patient in those regions |
+| Bring worst-quartile regions' waits to the global median | 4.5 | 1.1 | 2.2 | 3.4 | weeks saved per elective patient in those regions |
 | Bring worst-quartile regions' length of stay to the global median | 4.8 | 1.2 | 2.4 | 3.6 | bed-days saved per hospital stay |
 
 The gaps are measured exactly from the data. A gain can never exceed its gap, so gains are stated as shares of the gap an intervention closes: 25%, 50% and 75%. The 50% share is the planning case used in the dashboard and the deck. The shares are stated assumptions, not measurements; no intervention closes a whole gap, and the table never claims one does.
@@ -20,8 +20,8 @@ The gaps are measured exactly from the data. A gain can never exceed its gap, so
 ## How the Estimate Was Built
 
 - UK waits 2024: 15.5 weeks. EU member mean 2024: 11.5 weeks. Gap: 4.0 weeks. UK spending rose from $4,437 (2019) to $5,307 (2024) per capita over the same period, and among the 19 high-income countries in the data, spending and Recovery Score correlate weakly (0.22), so funding size alone does not explain the gap.
-- 2024 waits across all region-quarters: median 11.5 weeks, worst-quartile mean 16.2 weeks. Gap: 4.7 weeks.
-- 2024 length of stay: median 6.4 days, worst-quartile mean 11.2 days. Gap: 4.8 days per stay. Bed-days are the clearest waste unit in the data: every excess day is a bed, meals, laundry, energy and staff time spent on a patient who, at median performance, would have gone home.
+- 2024 waits across the 212 regions (each region averaged over its four quarters): median 11.5 weeks, worst-quartile mean 16.0 weeks. Gap: 4.5 weeks.
+- 2024 length of stay across the 212 regions: median 6.5 days, worst-quartile mean 11.3 days. Gap: 4.8 days per stay. Bed-days are the clearest waste unit in the data: every excess day is a bed, meals, laundry, energy and staff time spent on a patient who, at median performance, would have gone home.
 - Environmental link (SDG 12): shorter stays and fewer 30-day readmissions mean fewer bed-days and fewer repeat episodes for the same outcome. The dataset has no emissions column, so no carbon figure is claimed. The claim is resource use per outcome, measured in bed-days and weeks.
 
 ## Key Assumptions and Sensitivities

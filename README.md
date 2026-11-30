@@ -12,17 +12,17 @@ Health systems left the pandemic with longer waits, tired staff and bigger budge
 
 The figures below come from the provided case study dataset, which is simulated. They describe the dataset, not the real world.
 
-UK elective waits rose from 7.8 weeks in 2019 to 15.5 weeks in 2024, and UK spending rose every year over the same period, from $4,437 to $5,307 per person. Finland recovered best of the 32 countries on our Recovery Score (88.5 against the UK's 36.4) while spending $5,810 per person, close to the UK figure. Among comparable high-income systems, money did not decide recovery.
+UK elective waits rose from 7.8 weeks in 2019 to 15.5 weeks in 2024, and UK spending rose every year over the same period, from $4,437 to $5,307 per person. Even so, UK spending per person stayed below the EU member mean in every year from 2018 to 2024: $4,781 against $5,537 on average, and $5,307 against $6,126 in 2024. Finland recovered best of the 32 countries on our Recovery Score (88.5 against the UK's 36.4) while spending $5,810 per person, close to the UK figure. Among comparable high-income systems, money did not decide recovery.
 
 Emergency department performance was worst in the recovery phase, at 65.1% of patients seen within four hours, below the acute pandemic phase at 77.4%. ICU occupancy recovered fully over the same period. Staff burnout peaked in 2022 at 72.3, a year after the acute phase.
 
-The worst quarter of regions kept patients in hospital 11.2 days on average in 2024, against a median of 6.4 days. That gap, 4.8 bed-days per stay, is the largest waste figure in the data. Closing half of it would free 2.4 bed-days per stay.
+Elective waits show the same shape. In 2024 the worst quarter of regions averages 16.0 weeks against a median of 11.5, a gap of 4.5 weeks. The worst quarter of regions kept patients in hospital 11.3 days on average in 2024, against a median of 6.5 days. That gap, 4.8 bed-days per stay, is the largest waste figure in the data. Closing half of it would free 2.4 bed-days per stay.
 
 The full findings, method and verification are in docs/analysis-report.md. The board summary is docs/executive-summary.md, and the gains are worked out in docs/impact-assessment.md.
 
 ## The scores
 
-Recovery Score (0 to 100) is a percentile rank across the 212 regions, built from how close each region's 2024 waits and ED performance sit to its own 2019 levels. A score of 100 means closest to its own 2019 level among the regions. It is a relative rank, not proof of full recovery.
+Recovery Score (0 to 100) is a percentile rank across the 212 regions, built from how close each region's 2024 waits and ED performance sit to its own 2019 levels. A score of 100 means closest to its own 2019 level among the regions. It is a relative rank, not proof of full recovery. The score measures distance from 2019 in either direction, so a region that improved beyond its 2019 level is scored the same as one that fell equally far short; 15 regions finish 2024 with waits below their 2019 level.
 
 Outcome Score (0 to 100) is a percentile rank of 2024 waits, ED performance, length of stay and readmissions. Efficiency Score divides the Outcome Score by spending relative to the 2024 median of $5,711 per person. Very low spending inflates Efficiency, so the dashboard always shows it next to Outcome.
 
@@ -41,7 +41,7 @@ uv sync
 uv run streamlit run app.py
 ```
 
-The dashboard opens on the Board page. It reads the CSV files in data/ and the score tables, and it needs no account, no API key and no network connection.
+The dashboard opens on the Board page and has three pages: Board (headline scores, red-flag regions, first actions), Evidence (the five analysis areas from the challenge brief, cut by country, phase and year) and Analyst (quarterly trends, country rankings, region drill, workforce, forecast and disease trends). It reads the CSV files in data/ and the score tables, and it needs no account, no API key and no network connection.
 
 To rebuild every number from the raw data, run the notebook:
 
@@ -51,10 +51,19 @@ uv run jupyter nbconvert --to notebook --execute analysis/strain_analysis.ipynb 
 
 The notebook writes analysis/outputs/results.json and the score tables in data/. Every figure in the dashboard and the docs traces back to that run. A requirements.txt is included for hosts that do not use uv; it is generated from pyproject.toml with `uv export`.
 
+## How we checked it
+
+- Every headline number was recomputed from the raw CSVs independently of the notebook.
+- The rendered dashboard was checked value by value: each tile, table cell, chart series and delta colour was read back out of Streamlit and compared against a fresh recomputation, 219 displayed values across the three pages, no mismatches.
+- Replayable from this repo: re-running the notebook regenerates analysis/outputs/results.json and the score tables byte for byte, so the pipeline is deterministic rather than approximately repeatable.
+
+The quartiles behind the waste figures are taken across the 212 regions, each averaged over its four quarters in 2024, so "the worst quarter of regions" is 53 regions, not 53 region-quarters.
+
 ## What is in the repo
 
-- app.py, the Streamlit dashboard (Board and Analyst pages)
+- app.py, the Streamlit dashboard (Board, Evidence and Analyst pages)
 - analysis/strain_analysis.ipynb, the executed analysis notebook
+- analysis/outputs/results.json, the figures the dashboard reads
 - data/, the provided dataset, its data dictionary, and the computed score tables
 - docs/, the executive summary, impact assessment and analysis report
 

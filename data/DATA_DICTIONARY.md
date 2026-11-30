@@ -15,7 +15,7 @@
 | country | country.csv | One row per reference country | 32 | country\_id |
 | date | date.csv | One row per calendar quarter | 28 | date\_id |
 | health\_system | health\_system.csv | One row per fictional health system region | 212 | system\_id |
-| health\_performance | health\_performance.csv | One row per health system region per quarter | 5,936 | perf\_id |
+| health\_performance | fact\_health\_performance.csv | One row per health system region per quarter | 5,936 | perf\_id |
 | workforce | workforce.csv | One row per health system region per survey year (annual staff survey, fieldwork in Q4) | 1,484 | workforce\_id |
 
 Relationships
