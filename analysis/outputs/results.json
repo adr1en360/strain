@@ -1,0 +1,371 @@
+{
+  "eda": {
+    "fact_rows": 5936,
+    "fact_nulls_total": 0,
+    "workforce_nulls_total": 0,
+    "perf_id_unique": true,
+    "system_date_unique": true,
+    "regions_per_country_counts": {
+      "8": 17,
+      "4": 13,
+      "12": 2
+    },
+    "fact_system_ids_all_in_system": true,
+    "fact_country_matches_system_country": true,
+    "range_violations_icu_occupancy_pct": 0,
+    "range_violations_ed_4hr_pct": 0,
+    "range_violations_readmission_30d_pct": 0,
+    "range_violations_respiratory_illness_pct": 0,
+    "range_violations_elective_wait_weeks": 0,
+    "range_violations_health_spend_per_capita_usd": 0
+  },
+  "verify": {
+    "uk_waits_2019": 7.8,
+    "uk_waits_2021": 13.8,
+    "uk_waits_2024": 15.5,
+    "eu_waits_2021": 19.2,
+    "eu_waits_2024": 11.5,
+    "uk_spend_2019": 4437,
+    "uk_spend_2024": 5307,
+    "germany_waits_change_2019_2024": 0.1,
+    "sweden_waits_change_2019_2024": 0.1,
+    "norway_waits_change_2019_2024": 0.1,
+    "finland_waits_change_2019_2024": 0.1,
+    "denmark_waits_change_2019_2024": 0.3,
+    "france_waits_2024": 16.4,
+    "south_africa_waits_2024": 18.7,
+    "ed_acute": 77.4,
+    "ed_recovery": 65.1,
+    "ed_pre": 81.1,
+    "ed_post": 70.3,
+    "icu_acute": 81.8,
+    "icu_pre": 72.3,
+    "burnout_peak_year": 2022,
+    "burnout_peak_value": 72.3,
+    "burnout_2024": 63.7,
+    "vacancy_burnout_corr": 0.58,
+    "spend_waits_corr_2024": -0.58
+  },
+  "timeseries_global": {
+    "waits": {
+      "adf_pvalue": 0.046,
+      "seasonal_strength": 0.04,
+      "trend_first4_mean": 9.02,
+      "trend_last4_mean": 11.69,
+      "anomaly_quarters": []
+    },
+    "ed": {
+      "adf_pvalue": 0.0,
+      "seasonal_strength": 0.33,
+      "trend_first4_mean": 81.17,
+      "trend_last4_mean": 71.5,
+      "anomaly_quarters": []
+    },
+    "icu": {
+      "adf_pvalue": 0.006,
+      "seasonal_strength": 0.03,
+      "trend_first4_mean": 71.92,
+      "trend_last4_mean": 71.79,
+      "anomaly_quarters": [
+        "2020 Q2"
+      ]
+    }
+  },
+  "uk_forecast": {
+    "holdout_mape_pct": 3.1,
+    "forecast_2026_q4": 14.4,
+    "ci_2026_q4": [
+      8.3,
+      20.6
+    ]
+  },
+  "scores": {
+    "median_spend_2024_usd": 5711,
+    "top5_efficient_countries": [
+      "Ethiopia",
+      "Uganda",
+      "Malawi",
+      "Rwanda",
+      "India"
+    ],
+    "bottom5_efficient_countries": [
+      "Switzerland",
+      "United States",
+      "Austria",
+      "France",
+      "Australia"
+    ],
+    "top5_recovery_countries": [
+      "Finland",
+      "New Zealand",
+      "Norway",
+      "Sweden",
+      "Denmark"
+    ],
+    "bottom5_recovery_countries": [
+      "Uganda",
+      "Austria",
+      "India",
+      "France",
+      "Rwanda"
+    ],
+    "uk_efficiency_rank_of_32": 19,
+    "uk_recovery_rank_of_32": 22,
+    "worst10_regions_by_waits_2024": [
+      [
+        "South Africa Region 03",
+        "South Africa",
+        22.525
+      ],
+      [
+        "France Region 01",
+        "France",
+        21.125
+      ],
+      [
+        "Brazil Region 02",
+        "Brazil",
+        19.45
+      ],
+      [
+        "Italy Region 08",
+        "Italy",
+        19.0
+      ],
+      [
+        "South Africa Region 02",
+        "South Africa",
+        18.825
+      ],
+      [
+        "Uganda Region 03",
+        "Uganda",
+        18.5
+      ],
+      [
+        "United Kingdom Region 02",
+        "United Kingdom",
+        18.375
+      ],
+      [
+        "France Region 05",
+        "France",
+        17.725
+      ],
+      [
+        "Malawi Region 02",
+        "Malawi",
+        17.4
+      ],
+      [
+        "South Africa Region 01",
+        "South Africa",
+        17.025
+      ]
+    ]
+  },
+  "disease": {
+    "cardio_European Region": [
+      10.32,
+      11.21
+    ],
+    "diabetes_European Region": [
+      6.16,
+      6.85
+    ],
+    "cardio_Region of the Americas": [
+      8.2,
+      9.1
+    ],
+    "diabetes_Region of the Americas": [
+      10.51,
+      11.18
+    ],
+    "cardio_Western Pacific Region": [
+      8.84,
+      9.68
+    ],
+    "diabetes_Western Pacific Region": [
+      6.99,
+      7.71
+    ],
+    "cardio_African Region": [
+      2.59,
+      3.43
+    ],
+    "diabetes_African Region": [
+      4.44,
+      5.18
+    ],
+    "cardio_South-East Asia Region": [
+      4.45,
+      5.6
+    ],
+    "diabetes_South-East Asia Region": [
+      9.72,
+      10.49
+    ],
+    "cardio_Eastern Mediterranean Region": [
+      6.06,
+      6.86
+    ],
+    "diabetes_Eastern Mediterranean Region": [
+      20.82,
+      21.48
+    ],
+    "cancer_2024_by_income": {
+      "High income": 688.0,
+      "Low income": 68.0,
+      "Lower middle income": 90.0,
+      "Upper middle income": 254.0
+    }
+  },
+  "impact": {
+    "median_waits_2024": 11.5,
+    "worst_quartile_mean_waits_2024": 16.2,
+    "waits_gap_worstq_to_median": 4.7,
+    "median_los_2024": 6.4,
+    "worst_quartile_mean_los_2024": 11.2,
+    "los_gap_days_per_stay": 4.8,
+    "uk_waits_if_eu_mean_2024": 11.5,
+    "uk_weeks_saved_per_patient_if_eu_mean": 4.0,
+    "waits_gap_worstq_to_median_gain_low": 1.2,
+    "waits_gap_worstq_to_median_gain_base": 2.4,
+    "waits_gap_worstq_to_median_gain_high": 3.5,
+    "los_gap_days_per_stay_gain_low": 1.2,
+    "los_gap_days_per_stay_gain_base": 2.4,
+    "los_gap_days_per_stay_gain_high": 3.6,
+    "uk_weeks_saved_per_patient_if_eu_mean_gain_low": 1.0,
+    "uk_weeks_saved_per_patient_if_eu_mean_gain_base": 2.0,
+    "uk_weeks_saved_per_patient_if_eu_mean_gain_high": 3.0
+  },
+  "strain_types": {
+    "k": 4,
+    "seed": 42,
+    "silhouette": 0.276,
+    "counts": {
+      "Recovered": 77,
+      "Spending without recovery": 67,
+      "Strained and starved": 52,
+      "Bed-blocked": 16
+    },
+    "profile_means": {
+      "Strained and starved": {
+        "waits_24": 13.92,
+        "ed_24": 63.18,
+        "los_24": 5.44,
+        "readm_24": 13.33,
+        "spend_24": 313.31,
+        "recovery_score": 36.88,
+        "efficiency_score": 87.97,
+        "outcome_score": 43.61
+      },
+      "Recovered": {
+        "waits_24": 8.59,
+        "ed_24": 75.13,
+        "los_24": 6.57,
+        "readm_24": 13.16,
+        "spend_24": 8392.99,
+        "recovery_score": 70.14,
+        "efficiency_score": 37.0,
+        "outcome_score": 61.49
+      },
+      "Spending without recovery": {
+        "waits_24": 13.41,
+        "ed_24": 74.01,
+        "los_24": 7.34,
+        "readm_24": 13.24,
+        "spend_24": 5780.72,
+        "recovery_score": 37.07,
+        "efficiency_score": 40.17,
+        "outcome_score": 45.7
+      },
+      "Bed-blocked": {
+        "waits_24": 12.15,
+        "ed_24": 70.51,
+        "los_24": 16.8,
+        "readm_24": 13.52,
+        "spend_24": 4258.12,
+        "recovery_score": 46.71,
+        "efficiency_score": 33.46,
+        "outcome_score": 31.96
+      }
+    }
+  },
+  "story_check": {
+    "correlation_level": "country",
+    "high_income_countries": 19,
+    "spend_recovery_corr_high_income": 0.22,
+    "spend_recovery_corr_all_countries": 0.51,
+    "us_spend_mean_2024": 12869,
+    "recovered_spend_mean_ex_us_2024": 7566,
+    "norway_finland_spend_ratio": 1.8,
+    "strained_starved_regions": 52,
+    "strained_starved_under_rule0_threshold": 48
+  },
+  "actions": {
+    "los_worst_quartile_threshold_days": 8.34,
+    "basic_capacity_spend_threshold_usd": 1000,
+    "counts_by_action": {
+      "Fund an elective backlog programme": 81,
+      "Run a discharge and length-of-stay programme": 49,
+      "Fund basic capacity first: staff and essential supplies": 48,
+      "Fix ED patient flow before adding capacity": 34
+    },
+    "uk_actions": {
+      "Fund an elective backlog programme": 12
+    },
+    "worst10_actions": [
+      [
+        "South Africa Region 03",
+        "Strained and starved",
+        "Fund basic capacity first: staff and essential supplies"
+      ],
+      [
+        "France Region 01",
+        "Spending without recovery",
+        "Fund an elective backlog programme"
+      ],
+      [
+        "Brazil Region 02",
+        "Strained and starved",
+        "Fund an elective backlog programme"
+      ],
+      [
+        "Italy Region 08",
+        "Spending without recovery",
+        "Fund an elective backlog programme"
+      ],
+      [
+        "South Africa Region 02",
+        "Strained and starved",
+        "Fund basic capacity first: staff and essential supplies"
+      ],
+      [
+        "Uganda Region 03",
+        "Strained and starved",
+        "Fund basic capacity first: staff and essential supplies"
+      ],
+      [
+        "United Kingdom Region 02",
+        "Spending without recovery",
+        "Fund an elective backlog programme"
+      ],
+      [
+        "France Region 05",
+        "Spending without recovery",
+        "Run a discharge and length-of-stay programme"
+      ],
+      [
+        "Malawi Region 02",
+        "Strained and starved",
+        "Fund basic capacity first: staff and essential supplies"
+      ],
+      [
+        "South Africa Region 01",
+        "Strained and starved",
+        "Fund basic capacity first: staff and essential supplies"
+      ]
+    ]
+  }
+}
